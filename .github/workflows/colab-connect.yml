@@ -1,12 +1,12 @@
 name: ace acesmith
-﻿
+
 on:
   workflow_dispatch:
     inputs:
       session_minutes:
         description: 'Session duration after setup (15-300 minutes)'
         required: false
-        default: '330'
+        default: '300'
         type: string
       rdp_user:
         description: 'Custom RDP Username'
